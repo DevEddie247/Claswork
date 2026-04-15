@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+           margin: 0px;
+           padding: 0px;
+           box-sizing: border-box;
+        }
+        
+
+    .flex-container{
+        padding: 200px;
+       background-color: red;
+       display: flex;
+       flex-wrap: wrap;
+    }
+
+    .flex-item{
+        padding: 150px 150px;
+        background-color: blue;
+        display: inline;
+        justify-content: center;
+        gap: 50px;
+        /* margin-bottom: 30px; */
+        margin-right: 30px;
+        margin-bottom: 30px;
+        flex-wrap: 25px;
+    }
+
+    .flex-item:nth-child(1) {
+        background-color: white;
+
+    }
+    
+
+   </style>
+</head>
+<body>
+    <!-- <h1>Welcome to class</h1>
+    <a href="">Bobtizzy</a> -->
+
+    <div class="flex-container">
+        <div class="flex-item"></div>
+        <div class="flex-item"></div>
+        <div class="flex-item"></div>
+        <div class="flex-item"></div>
+        <div class="flex-item"></div>
+        <div class="flex-item"></div>
+    </div>
+</body>
+</html>
